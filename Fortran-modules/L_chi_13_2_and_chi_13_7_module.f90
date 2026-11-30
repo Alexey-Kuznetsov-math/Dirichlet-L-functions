@@ -12,7 +12,7 @@ module L_chi_13_2_and_chi_13_7_module
 ! Website: https://kuznetsovmath.ca/
 ! Email: akuznets@yorku.ca
 !
-! Created: 6-October-2026
+! Created: 30-November-2026
 !
 ! License: BSD 3-Clause (https://opensource.org/licenses/BSD-3-Clause)
 !--------------------------------------------------------------------------
