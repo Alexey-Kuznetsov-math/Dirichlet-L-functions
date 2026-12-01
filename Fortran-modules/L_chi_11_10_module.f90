@@ -966,6 +966,7 @@ complex(kind=qp), parameter :: omega_r5(1:40)=[omega_r5_half,-omega_r5_half(20:1
         do r=1,48
             m=base+res210(r)
             if (m>x) exit
+            if (mod(m,11)==0) cycle
             if (m>1) sum1=sum1+chi(1+mod(m-1,11))*exp(-s*log(real(m, kind=qp)))
         end do
         end do
