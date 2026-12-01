@@ -1886,6 +1886,7 @@ module L_chi_13_5_and_chi_13_8_module
         do r=1,48
             m=base+res210(r)
             if (m>x) exit
+            if (mod(m,13)==0) cycle
             if (m>1) sum1=sum1+chi(1+mod(m-1,13))*exp(-s*log(real(m, kind=qp)))
         end do
         end do
