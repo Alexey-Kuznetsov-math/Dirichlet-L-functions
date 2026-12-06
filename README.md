@@ -183,10 +183,10 @@ program example
     s = cmplx(0.5_qp, 100.0_qp, kind=qp)
 
     value = L_3_2(s)
-    print *, 'L(s) = ', value
+    print *, "L(s) = ", value
 
     values = L_3_2_prime(s)
-    print *, 'L(s) = ', values(1)
+    print *, "L(s) = ", values(1)
     print *, "L'(s) = ", values(2)
 end program example
 ```
