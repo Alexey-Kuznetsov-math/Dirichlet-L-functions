@@ -12,7 +12,7 @@ This repository provides:
 
 ## Supported characters
 
-The code and coefficient tables cover all 26 primitive Dirichlet characters with modulus $3\leq q\leq12$. Character names $\chi_{q,a}$ use the Conrey labels employed by the [LMFDB](https://www.lmfdb.org/).
+The code and coefficient tables cover all 44 primitive Dirichlet characters with modulus $3\leq q\leq16$. Character names $\chi_{q,a}$ use the Conrey labels employed by the [LMFDB](https://www.lmfdb.org/).
 
 | Modulus $q$ | Character labels $a$ |
 |---|---|
@@ -24,6 +24,9 @@ The code and coefficient tables cover all 26 primitive Dirichlet characters with
 | 9 | 2, 4, 5, 7 |
 | 11 | 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | 12 | 11 |
+| 13 | 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
+| 15 | 2, 8, 14 |
+| 16 | 3, 5, 11, 13 |
 
 For example, $\chi_{3,2}$ has values $(1,-1,0)$ on the residue classes $1,2,3$, and $\chi_{4,3}$ has values $(1,0,-1,0)$ on $1,2,3,4$. The latter gives the Dirichlet beta function.
 
@@ -139,6 +142,16 @@ The directory [Fortran-modules](Fortran-modules) contains the following source f
 | [L_chi_11_7_and_chi_11_8_module.f90](Fortran-modules/L_chi_11_7_and_chi_11_8_module.f90) | `L_11_7`, `L_11_8` |
 | [L_chi_11_10_module.f90](Fortran-modules/L_chi_11_10_module.f90) | `L_11_10` |
 | [L_chi_12_11_module.f90](Fortran-modules/L_chi_12_11_module.f90) | `L_12_11` |
+| [L_chi_13_2_and_chi_13_7_module.f90](Fortran-modules/L_chi_13_2_and_chi_13_7_module.f90) | `L_13_2`, `L_13_7` |
+| [L_chi_13_3_and_chi_13_9_module.f90](Fortran-modules/L_chi_13_3_and_chi_13_9_module.f90) | `L_13_3`, `L_13_9` |
+| [L_chi_13_4_and_chi_13_10_module.f90](Fortran-modules/L_chi_13_4_and_chi_13_10_module.f90) | `L_13_4`, `L_13_10` |
+| [L_chi_13_5_and_chi_13_8_module.f90](Fortran-modules/L_chi_13_5_and_chi_13_8_module.f90) | `L_13_5`, `L_13_8` |
+| [L_chi_13_6_and_chi_13_11_module.f90](Fortran-modules/L_chi_13_6_and_chi_13_11_module.f90) | `L_13_6`, `L_13_11` |
+| [L_chi_13_12_module.f90](Fortran-modules/L_chi_13_12_module.f90) | `L_13_12` |
+| [L_chi_15_2_and_chi_15_8_module.f90](Fortran-modules/L_chi_15_2_and_chi_15_8_module.f90) | `L_15_2`, `L_15_8` |
+| [L_chi_15_14_module.f90](Fortran-modules/L_chi_15_14_module.f90) | `L_15_14` |
+| [L_chi_16_3_and_chi_16_11_module.f90](Fortran-modules/L_chi_16_3_and_chi_16_11_module.f90) | `L_16_3`, `L_16_11` |
+| [L_chi_16_5_and_chi_16_13_module.f90](Fortran-modules/L_chi_16_5_and_chi_16_13_module.f90) | `L_16_5`, `L_16_13` |
 
 Each function has a corresponding function with `_prime` appended to its name. For example:
 
