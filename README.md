@@ -166,7 +166,7 @@ integer, parameter :: qp = selected_real_kind(33, 4931)
 
 The functions are not vectorized. The parameter `qp` is private to each module, so the calling program should declare the same kind parameter.
 
-Each module is self-contained and includes its required coefficients and helper routines. A Fortran compiler supporting the requested real kind is sufficient; MPFUN2020 and the coefficient ZIP archives are not required to compile or run these modules.
+Each module is self-contained and includes its required coefficients and helper routines. A Fortran compiler supporting the requested real kind is sufficient.
 
 ### Example program
 
