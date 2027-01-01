@@ -1,18 +1,16 @@
 # Dirichlet-L-functions
-Fortran code for computing some Dirichlet L-functions (and their derivatives) in the complex plane, as well as quadrature coefficients for computing these Dirichlet L-functions in high-precision. 
 
-# Dirichlet-L-functions
-
-Supplementary materials and Fortran code for the paper **“Simple and accurate approximations to Dirichlet L-functions”** by A. Kuznetsov (2026), available as [arXiv:2610.10595](https://arxiv.org/abs/2610.10595); see [Reference 1](#references).
-
-This repository provides:
+This repository contains Fortran code and supplementary materials for the paper **“Simple and accurate approximations to Dirichlet L-functions”** by A. Kuznetsov (2026), available as [arXiv:2610.10595](https://arxiv.org/abs/2610.10595) (see [Reference 1](#references)).
 
 - [Fortran modules](Fortran-modules) for computing Dirichlet $L$-functions $L(s,\chi)$ and their derivatives $L'(s,\chi)$ for complex $s$, using quadruple precision.
 - [Quadrature coefficients](omega_lambda_coefficients) for the approximations $L_p(s,\chi)$ described in the paper, supplied at several precisions.
+- [Zero-finding routines](finding_critical_zeros) for Dirichlet $L$-functions and the Riemann zeta function on the critical line $s=1/2+it$.
+
+You can [download the precomputed zero ordinates](https://kuznetsovmath.ca/critical-zeros-of-dirichlet-l-functions/) for $0 < t < 10^7$ from the author's website.
 
 ## Supported characters
 
-The code and coefficient tables cover all 44 primitive Dirichlet characters with modulus $3\leq q\leq16$. Character names $\chi_{q,a}$ use the Conrey labels employed by the [LMFDB](https://www.lmfdb.org/).
+The Fortran modules and coefficient tables cover all 44 primitive Dirichlet characters with modulus $3\leq q\leq16$. Character names $\chi_{q,a}$ use the Conrey labels employed by the [LMFDB](https://www.lmfdb.org/).
 
 | Modulus $q$ | Character labels $a$ |
 |---|---|
@@ -29,6 +27,14 @@ The code and coefficient tables cover all 44 primitive Dirichlet characters with
 | 16 | 3, 5, 11, 13 |
 
 For example, $\chi_{3,2}$ has values $(1,-1,0)$ on the residue classes $1,2,3$, and $\chi_{4,3}$ has values $(1,0,-1,0)$ on $1,2,3,4$. The latter gives the Dirichlet beta function.
+
+## Zeros on the critical line
+
+The [finding_critical_zeros](finding_critical_zeros) directory contains one Fortran program for $\zeta(s)$ and one for each of the 16 primitive Dirichlet characters with $3\leq q\leq9$.
+
+Each program uses the argument principle to count zeros in the critical strip and locates zeros on the critical line by detecting sign changes of the corresponding Hardy function. It then refines the ordinates using Newton’s method in quadruple precision.
+
+See `README.txt` in each ZIP archive for details of the algorithm and instructions on compiling and running the program.
 
 ## Quadrature coefficients
 
